@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Cup 2026 Sweepstake</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..900&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="hero-trophy">🏆</div>
+      <div class="hero-text">
+        <p class="hero-kicker">USA · Mexico · Canada</p>
+        <h1>World Cup 2026 <span>Sweepstake</span></h1>
+        <p class="hero-sub">9 players · 4 tiers · 1 team from each tier</p>
+      </div>
+      <div class="hero-live" id="heroStatus">READY</div>
+    </header>
+
+    <section id="tiers"></section>
+
+    <section id="summary" class="summary" hidden>
+      <h2>Final hands</h2>
+      <div id="summaryList"></div>
+    </section>
+  </main>
+
+  <div class="control-bar">
+    <button id="drawBtn" class="btn btn-draw">Start the draw</button>
+    <button id="resetBtn" class="btn btn-reset" hidden>Reset</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
