@@ -19,10 +19,24 @@
       <div class="hero-text">
         <p class="hero-kicker">USA · Mexico · Canada</p>
         <h1>World Cup 2026 <span>Sweepstake</span></h1>
-        <p class="hero-sub">9 players · 4 tiers · 1 team from each tier</p>
+        <p class="hero-sub" id="heroSub">9 players · 4 tiers · 1 team from each tier</p>
       </div>
       <div class="hero-live" id="heroStatus">READY</div>
     </header>
+
+    <section class="settings" id="settings">
+      <header class="settings-header">
+        <h2>Players</h2>
+        <div class="stepper">
+          <button id="countDown" class="stepper-btn" aria-label="Fewer players">−</button>
+          <span id="countValue" class="stepper-value">9</span>
+          <button id="countUp" class="stepper-btn" aria-label="More players">+</button>
+        </div>
+      </header>
+      <div id="playerInputs" class="player-grid"></div>
+      <p id="settingsError" class="settings-error" hidden></p>
+      <p class="settings-hint" id="settingsHint" hidden>Settings are locked — hit Reset to change players.</p>
+    </section>
 
     <section id="tiers"></section>
 
