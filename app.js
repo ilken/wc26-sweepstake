@@ -60,7 +60,7 @@ const TIER_META = [
   { name: 'Tier 4', tag: 'Underdogs' },
 ];
 
-const MIN_PLAYERS = 2;
+const MIN_PLAYERS = 4;
 const MAX_PLAYERS = 12; // 4 tiers × 12 = 48 teams
 const DEFAULT_PLAYERS = 9;
 const NUMBER_WORDS = [

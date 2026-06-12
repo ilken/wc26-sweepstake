@@ -4,4 +4,4 @@ A single-page sweepstake draw for the 2026 World Cup. The 48 qualified teams are
 
 **Run it:** open `index.html` in a browser — no build, no dependencies.
 
-**Players:** set the number of players (2–12, default 9) and edit names directly in the Players panel. Settings lock once the draw has run; Reset unlocks them.
+**Players:** set the number of players (4–12, default 9) and edit names directly in the Players panel. Settings lock once the draw has run; Reset unlocks them.
