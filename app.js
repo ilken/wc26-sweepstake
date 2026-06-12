@@ -40,7 +40,7 @@ const TIERS = [
       { name: 'Uruguay', flag: '🇺🇾' },
       { name: 'USA', flag: '🇺🇸' },
       { name: 'Mexico', flag: '🇲🇽' },
-      { name: 'Switzerland', flag: '🇨🇭' },
+      { name: 'Türkiye', flag: '🇹🇷' },
       { name: 'Japan', flag: '🇯🇵' },
       { name: 'Senegal', flag: '🇸🇳' },
     ],
@@ -53,18 +53,18 @@ const TIERS = [
       { name: 'South Korea', flag: '🇰🇷' },
       { name: 'Ecuador', flag: '🇪🇨' },
       { name: 'Austria', flag: '🇦🇹' },
-      { name: 'Australia', flag: '🇦🇺' },
+      { name: 'Paraguay', flag: '🇵🇾' },
       { name: 'Canada', flag: '🇨🇦' },
       { name: 'Norway', flag: '🇳🇴' },
       { name: 'Sweden', flag: '🇸🇪' },
-      { name: 'Türkiye', flag: '🇹🇷' },
+      { name: 'Switzerland', flag: '🇨🇭' },
     ],
   },
   {
     name: 'Tier 4',
     tag: 'Underdogs',
     teams: [
-      { name: 'Paraguay', flag: '🇵🇾' },
+      { name: 'Australia', flag: '🇦🇺' },
       { name: 'Egypt', flag: '🇪🇬' },
       { name: 'Algeria', flag: '🇩🇿' },
       { name: 'Tunisia', flag: '🇹🇳' },
@@ -269,7 +269,10 @@ resetBtn.addEventListener('click', () => {
 
 renderTiers();
 const saved = loadDraw();
-if (saved) {
+// Discard a saved draw that no longer matches the team data (e.g. after tier edits).
+if (saved && saved.every((a) => document.getElementById(cardId(a.tierIndex, a.team)))) {
   saved.forEach((a) => revealCard(a, { animate: false }));
   showFinalState(saved);
+} else if (saved) {
+  localStorage.removeItem(STORAGE_KEY);
 }
