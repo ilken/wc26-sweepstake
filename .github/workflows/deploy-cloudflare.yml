@@ -1,0 +1,28 @@
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: cloudflare-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Served at ilken.pages.dev/wc26-sweepstake/ by the portfolio's proxy.
+      - name: Nest the site under its subpath
+        run: |
+          mkdir -p deploy/wc26-sweepstake
+          cp index.html app.js style.css screenshot.png deploy/wc26-sweepstake/
+
+      - name: Deploy
+        run: npx --yes wrangler@4 pages deploy deploy --project-name wc26-sweepstake --branch main
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
