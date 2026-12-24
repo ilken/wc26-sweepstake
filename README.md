@@ -1,6 +1,6 @@
 # World Cup 2026 Sweepstake
 
-**Live demo: [ilken.github.io/wc26-sweepstake](https://ilken.github.io/wc26-sweepstake/)**
+**Live demo: [ilken.pages.dev/wc26-sweepstake](https://ilken.pages.dev/wc26-sweepstake/)**
 
 A single-page sweepstake draw for the 2026 World Cup. The 48 qualified teams are ranked strongest → weakest and sliced into 4 strength tiers based on the player count (Tiers 1–3 get one team per player, Tier 4 the rest). Each player is randomly assigned one team per tier with an animated, one-by-one reveal. Settings and the draw result persist in `localStorage` until you hit Reset.
 
